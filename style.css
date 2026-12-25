@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light dark;
+  --fond: light-dark(#fafafa, #111);
+  --encre: light-dark(#161616, #ececec);
+  --discret: light-dark(#666, #9a9a9a);
+  --trait: light-dark(#d9d9d9, #333);
+  --demande: light-dark(#2a6fd6, #6aa5ff);
+  --offre: light-dark(#138a5e, #3fcf97);
+  --geographie: light-dark(#d9561f, #ff8a57);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  min-height: 100vh;
+  padding: 4rem 1.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  background: var(--fond);
+  color: var(--encre);
+  font: 1.125rem/1.65 Charter, "Iowan Old Style", Georgia, serif;
+}
+main { flex: 1; }
+h1, h2, .retour, footer, time, figcaption, svg text { font-family: system-ui, sans-serif; }
+h1 { margin: 0; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+h1.nom { font-size: clamp(3rem, 14vw, 6rem); letter-spacing: -0.04em; }
+h2 { margin: 3rem 0 0.75rem; font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.01em; }
+p { margin: 0 0 1.1rem; }
+a { color: inherit; text-underline-offset: 0.18em; }
+a:focus-visible, svg:focus-visible { outline: 2px solid var(--demande); outline-offset: 4px; }
+time, figcaption { color: var(--discret); font-size: 0.9rem; }
+.retour { display: inline-block; margin-bottom: 2.5rem; font-weight: 600; text-decoration: none; }
+.papiers { margin: 0; padding: 0; list-style: none; }
+.papiers li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; padding: 0.75rem 0; border-top: 1px solid var(--trait); }
+footer { margin-top: 4rem; font-size: 1rem; }
+figure { margin: 2rem 0 0; }
+figcaption { text-align: center; }
+#cube { display: block; width: 100%; height: auto; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#cube.prise { cursor: grabbing; }
+#cube text { font-size: 17px; font-weight: 600; fill: var(--encre); paint-order: stroke; stroke: var(--fond); stroke-width: 5px; stroke-linejoin: round; }
+@media (max-width: 34rem) {
+  body { padding-top: 2.5rem; }
+  #cube text { font-size: 24px; }
+}
