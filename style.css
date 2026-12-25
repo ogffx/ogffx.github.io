@@ -32,7 +32,9 @@ time, figcaption { color: var(--discret); font-size: 0.9rem; }
 .retour { display: inline-block; margin-bottom: 2.5rem; font-weight: 600; text-decoration: none; }
 .papiers { margin: 0; padding: 0; list-style: none; }
 .papiers li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; padding: 0.75rem 0; border-top: 1px solid var(--trait); }
-footer { margin-top: 4rem; font-size: 1rem; }
+footer { margin-top: 4rem; }
+footer a { display: inline-block; padding: 0.6rem; margin: -0.6rem; }
+footer svg { display: block; }
 figure { margin: 2rem 0 0; }
 figcaption { text-align: center; }
 #cube { display: block; width: 100%; height: auto; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
